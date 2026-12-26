@@ -49,38 +49,130 @@ kelimeler = {
 }
 
 if sayfa == "Ana Sayfa":
-    st.title("DİSİS")
-    st.subheader("Dijital Sözcük İzleme ve Sınıflandırma Sistemi")
 
-    st.write(
-        "Türkçedeki sözcüklerin dijital ortamdaki "
-        "anlam değişimlerini ve günlük dile taşınma "
-        "göstergelerini inceleyen araştırma platformu."
-    )
+    st.markdown("""
+    <style>
+    .disis-hero {
+        background: linear-gradient(120deg, #17263C, #263D59);
+        padding: 42px 38px;
+        border-radius: 18px;
+        color: #F8F5EE;
+        margin-bottom: 28px;
+        border-bottom: 4px solid #B99A61;
+    }
+    .disis-hero h1 {
+        color: #F8F5EE;
+        font-size: 38px;
+        margin-bottom: 8px;
+        letter-spacing: 2px;
+    }
+    .disis-hero p {
+        color: #E8E1D4;
+        font-size: 17px;
+        line-height: 1.7;
+    }
+    .disis-card {
+        background: #FFFFFF;
+        border: 1px solid #E5DED1;
+        border-radius: 14px;
+        padding: 22px;
+        min-height: 145px;
+    }
+    .disis-card h3 {
+        color: #17263C;
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+    .disis-card p {
+        color: #5D6875;
+        font-size: 14px;
+        line-height: 1.6;
+    }
+    .disis-section {
+        background: #FFFFFF;
+        border-left: 4px solid #B99A61;
+        padding: 22px 25px;
+        border-radius: 10px;
+        margin-top: 28px;
+        margin-bottom: 20px;
+    }
+    .disis-section h3 {
+        color: #17263C;
+    }
+    .disis-section p {
+        color: #4E5967;
+        line-height: 1.8;
+    }
+    </style>
+    """, unsafe_allow_html=True)
 
-    st.divider()
+    st.markdown("""
+    <div class="disis-hero">
+        <h1>DİSİS</h1>
+        <p>
+        Dijital Sözcük İzleme ve Sınıflandırma Sistemi
+        </p>
+        <p>
+        Kelimelerin dijital dünyadaki dönüşümünü,
+        anlam yolculuğunu ve gündelik dile yansımalarını
+        bilimsel verilerle inceleyin.
+        </p>
+    </div>
+    """, unsafe_allow_html=True)
 
-    st.header("Sözcüklerin dijital yolculuğu")
+    st.markdown("### Sözcüklerin Dijital Yolculuğu")
+    st.write("Dil, dijital dünyada değişir; sözcükler yeni anlamlar ve kullanım biçimleri kazanır.")
 
     a, b, c = st.columns(3)
-    a.metric("Aday sözcük", "8")
-    b.metric("Araştırma verisi", "Henüz girilmedi")
-    c.metric("Anket yanıtı", "Henüz girilmedi")
 
-    st.info(
-        "Bu sürüm başlangıç prototipidir. "
-        "Gösterilen 8 sözcük araştırma adayıdır; "
-        "henüz doğrulanmış sonuç değildir."
-    )
+    a.metric("Aday Sözcük", len(kelimeler))
+    b.metric("Araştırma Verisi", "Henüz girilmedi")
+    c.metric("Anket Yanıtı", "Henüz girilmedi")
 
-    st.subheader("Araştırmanın amacı")
-    st.write(
-        "Dijital platformlarda farklı anlamlarda kullanılan "
-        "Türkçe sözcüklerin kullanım biçimlerini, "
-        "yaygınlaşma göstergelerini ve günlük dildeki "
-        "karşılıklarını incelemek."
-    )
+    st.markdown("""
+    <div class="disis-section">
+        <h3>Araştırmanın Amacı</h3>
+        <p>
+        Dijital platformlarda farklı anlamlarda kullanılan Türkçe
+        sözcüklerin kullanım biçimlerini, yaygınlaşma göstergelerini
+        ve günlük dildeki karşılıklarını incelemek.
+        </p>
+    </div>
+    """, unsafe_allow_html=True)
 
+    st.markdown("### Araştırma Modülleri")
+
+    x, y, z = st.columns(3)
+
+    with x:
+        st.markdown("""
+        <div class="disis-card">
+            <h3>01 · Sözcük Kütüphanesi</h3>
+            <p>Sözcüklerin geleneksel ve dijital anlamlarını inceleyin.</p>
+        </div>
+        """, unsafe_allow_html=True)
+
+    with y:
+        st.markdown("""
+        <div class="disis-card">
+            <h3>02 · Veri Merkezi</h3>
+            <p>Dijital örnekleri ve araştırma verilerini düzenleyin.</p>
+        </div>
+        """, unsafe_allow_html=True)
+
+    with z:
+        st.markdown("""
+        <div class="disis-card">
+            <h3>03 · Analiz Paneli</h3>
+            <p>Kullanım ve yaygınlaşma göstergelerini değerlendirin.</p>
+        </div>
+        """, unsafe_allow_html=True)
+
+    st.markdown("""
+    <div style="text-align:center; padding:25px 0 8px 0; color:#7B817F;">
+        <i>Kelimeyi Anla, Çağı Yorumla.</i>
+    </div>
+    """, unsafe_allow_html=True)
 elif sayfa == "Sözcük Kütüphanesi":
     st.title("Sözcük Kütüphanesi")
 

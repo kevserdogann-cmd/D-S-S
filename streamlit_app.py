@@ -10,13 +10,13 @@ st.set_page_config(
 st.markdown("""
 <style>
 .stApp {
-    background-color: #F7F7FB;
+    background-color: #F4F1EA;
 }
 h1, h2, h3 {
-    color: #252442;
+    color: #17263C;
 }
 [data-testid="stMetric"] {
-    background: white;
+    background: #FFFFFF;
     padding: 18px;
     border-radius: 12px;
     border: 1px solid #E8E6F0;

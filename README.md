@@ -1,2 +1,2 @@
-# D-S-S
+# DİSİS
 Dijital Sözlük İzleme ve Sınıflandırma Sistemi

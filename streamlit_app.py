@@ -6,7 +6,7 @@ st.set_page_config(
     page_icon="📚",
     layout="wide"
 )
-st.sidebar.image("WhatsApp Image 2026-12-26 at 23.11.54.jpeg", width=200)
+st.sidebar.image("WhatsApp Image 2026-12-26 at 23.11.54.jpeg", width=150)
 st.markdown("""
 <style>
 .stApp {
